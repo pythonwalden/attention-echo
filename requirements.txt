@@ -1,0 +1,5 @@
+numpy
+scipy
+pillow
+safetensors
+huggingface_hub
