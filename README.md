@@ -1,6 +1,6 @@
-# 回声矩阵 · Attention Echo
+<img src="docs/project-cover.png" width="100%" alt="回声矩阵 · Attention Echo">
 
-**用同一句英文比较 BERT Tiny 第一层和第二层的注意力分布。**
+**对照 BERT Tiny 两层自注意力矩阵，观察同一组词元在不同层中的注意力分布。**
 
 [inference.py](inference.py) 读取预训练权重，用 NumPy 和 SciPy 实现前向传播，保留每层两个注意力头的权重矩阵。[render.py](render.py) 对两个头取平均，用相同的词元顺序绘制两张图。Android 桌面组件负责切换预先生成的图像，无需在手机上运行模型。
 
